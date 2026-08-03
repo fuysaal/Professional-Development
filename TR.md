@@ -19,6 +19,7 @@ TR
     - Yetki Yükseltme
     - Python
     - Web Sızma Testi
+    - Veri Yapıları ve Algoritma
 
 * Microsoft Learning (Kurs Tamamlama Belgesi)
     - SOC Program Foundations Training
@@ -67,6 +68,7 @@ EN
     - Privilege Escalation
     - Python
     - Web Penetration Testing
+    - Data Structures and Algorithms
 
 * Microsoft Learning (Validation of Course Completion)
     - SOC Program Foundations Training

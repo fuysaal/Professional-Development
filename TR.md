@@ -1,94 +1,59 @@
-TR
+# Mesleki Gelişim
 
-* Cisco Networking Academy (Kurs Tamamlama Belgesi)
-    - Ethical Hacker
-    - Introduction ToCybersecurity
+Güvenlik operasyonları, tehdit istihbaratı ve sızma testi alanlarında tamamlanan kurs ve eğitimler. Bunlar kurs tamamlama belgeleridir, sertifika sınavı değildir.
 
-* BTK Akademi (Kurs Tamamlama Belgesi)
-    - Uygulamalı Sızma Testi
-    - Web Uygulama Sızma Testi
-    - SIEM Temelleri
-    - Kali Linux
-    - Siber Güvenliğe Giriş
-    - Siber Tehdit İstihbaratı ve Tehdit Avcılığı
+[English](README.md)
 
-* Udemy (Kurs Tamamlama Belgesi)
-    - Etik Hacker
-    - Ağ içi Saldırılar
-    - Mobil Sızma Testi
-    - Yetki Yükseltme
-    - Python
-    - Web Sızma Testi
-    - Veri Yapıları ve Algoritma
+## TryHackMe
+- CTF görevleri ve öğrenme yollarıyla global ilk %1
 
-* Microsoft Learning (Kurs Tamamlama Belgesi)
-    - SOC Program Foundations Training
+## Microsoft Learn
+- SOC Program Foundations Training
 
-* EC-Council (Kurs Tamamlama Belgesi)
-    - Understanding Cyber Attacks and Defenses
-    - Building and Configuring Your Cybersecurity Attack Lab
-    - Mastering OSINT and Dark Web Intelligence
-    - Deep Web and Cybersecurity
-    - Learn Burp Suite for Advanced Web Penetration Testing
-    - OWASP API Top 10 crAPI
-    - SOC for Blue Teaming
-    - Preparing for a SOC Analyst Job
-    - Designing & Deploying a Zero-Trust Architecture
-    - Red Team Mastery: Advanced Offensive Security
-    - Emulate Adversarial Activity with Atomic Red Team
-    - Security Automation in AWS with Python
-    - Effective Risk Management with ISO 31000
-    - The Ultimate Guide to NIST SP 800-171 Standard for CUI Protection
-    - Data Science for Cybersecurity
-    - Machine Learning for Application in Digital Forensics
-    - Generative AI for Cybersecurity
-    - AI for Cybersecurity & Bug Bounty Hunting
+## Cisco Networking Academy
+- Ethical Hacker
+- Introduction to Cybersecurity
 
+## BTK Akademi
+- SIEM Temelleri
+- Siber Tehdit İstihbaratı ve Tehdit Avcılığı
+- Uygulamalı Sızma Testi
+- Web Uygulama Sızma Testi
+- Kali Linux
+- Siber Güvenliğe Giriş
 
+## EC-Council
+**Güvenlik operasyonları ve tehdit istihbaratı**
+- SOC for Blue Teaming
+- Preparing for a SOC Analyst Job
+- Mastering OSINT and Dark Web Intelligence
+- Deep Web and Cybersecurity
+- Understanding Cyber Attacks and Defenses
 
+**Saldırı güvenliği**
+- Emulate Adversarial Activity with Atomic Red Team
+- Red Team Mastery: Advanced Offensive Security
+- Learn Burp Suite for Advanced Web Penetration Testing
+- OWASP API Top 10 crAPI
+- Building and Configuring Your Cybersecurity Attack Lab
+- AI for Cybersecurity & Bug Bounty Hunting
 
-EN
+**Mimari, risk ve uyum**
+- Designing & Deploying a Zero-Trust Architecture
+- Effective Risk Management with ISO 31000
+- The Ultimate Guide to NIST SP 800-171 Standard for CUI Protection
 
-* Cisco Networking Academy (Validation of Course Completion)
-    - Ethical Hacker
-    - Introduction ToCybersecurity
+**Veri, yapay zekâ ve otomasyon**
+- Generative AI for Cybersecurity
+- Data Science for Cybersecurity
+- Machine Learning for Application in Digital Forensics
+- Security Automation in AWS with Python
 
-* BTK Academy (Validation of Course Completion)
-    - Applied Penetration Testing
-    - Web Application Penetration Testing
-    - SIEM Fundamentals
-    - Kali Linux
-    - Introduction to Cybersecurity
-    - Cyber Threat Intelligence and Threat Hunting
-
-* Udemy (Kurs Tamamlama Belgesi)
-    - Ethical Hacker
-    - Internal Network Attacks
-    - Mobile Penetration Testing
-    - Privilege Escalation
-    - Python
-    - Web Penetration Testing
-    - Data Structures and Algorithms
-
-* Microsoft Learning (Validation of Course Completion)
-    - SOC Program Foundations Training
-
-* EC-Council (Validation of Course Completion)
-    - Understanding Cyber Attacks and Defenses
-    - Building and Configuring Your Cybersecurity Attack Lab
-    - Mastering OSINT and Dark Web Intelligence
-    - Deep Web and Cybersecurity
-    - Learn Burp Suite for Advanced Web Penetration Testing
-    - OWASP API Top 10 crAPI
-    - SOC for Blue Teaming
-    - Preparing for a SOC Analyst Job
-    - Designing & Deploying a Zero-Trust Architecture
-    - Red Team Mastery: Advanced Offensive Security
-    - Emulate Adversarial Activity with Atomic Red Team
-    - Security Automation in AWS with Python
-    - Effective Risk Management with ISO 31000
-    - The Ultimate Guide to NIST SP 800-171 Standard for CUI Protection
-    - Data Science for Cybersecurity
-    - Machine Learning for Application in Digital Forensics
-    - Generative AI for Cybersecurity
-    - AI for Cybersecurity & Bug Bounty Hunting
+## Udemy
+- Etik Hacker
+- Ağ İçi Saldırılar
+- Yetki Yükseltme
+- Web Sızma Testi
+- Mobil Sızma Testi
+- Python
+- Veri Yapıları ve Algoritma

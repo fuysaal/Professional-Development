@@ -2,8 +2,6 @@
 
 Completed courses and training in security operations, threat intelligence and penetration testing. These are course-completion records, not certification exams.
 
-[Türkçe](TR.md)
-
 ## TryHackMe
 - Global top 1% through CTF challenges and learning paths
 
